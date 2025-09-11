@@ -222,7 +222,7 @@ export const deleteProductByIdHandler = (req, res) => {
     });
   }
 
-  const index = products.indexOf(book);
+  const index = products.indexOf(product);
   products.splice(index, 1);
 
   res.status(200).json({
